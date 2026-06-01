@@ -1,0 +1,5 @@
+export const STATUS_CODES = {
+    STATUS_201: 201,
+    STATUS_400: 400,
+    STATUS_401: 401
+}

@@ -1,0 +1,9 @@
+{
+    "name":"backend-fundamental-platform-system",
+    "private":"true",
+    "workspaces":["apps/*"],
+    "scripts": {
+        "dev": "npm run dev --workspaces=api",
+        "start": "npm run start --workspaces=api"
+    }
+}
